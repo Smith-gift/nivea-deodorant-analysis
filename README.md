@@ -4,7 +4,9 @@ An interactive dashboard that explores which NIVEA deodorants people prefer, why
 
 > **Simulated data.** This is an independent portfolio case study. The 13,574 survey responses are simulated, and the project was not commissioned by or affiliated with NIVEA. The findings demonstrate analysis, not real market facts.
 
-![Dashboard overview](images/dashboard.png)
+## [▶ Open the interactive dashboard](https://smith-gift.github.io/nivea-deodorant-analysis/)
+
+[![Dashboard overview](images/dashboard.png)](https://smith-gift.github.io/nivea-deodorant-analysis/)
 
 *Overview: all 13,574 simulated responses. Black & White is the overall favourite product (17%).*
 
@@ -18,7 +20,7 @@ Click the fields at the top of the dashboard to change the data visuals:
 
 The numbers, charts and chart headlines update straight away. The recommendations always use the full dataset. Hover over a bar on a computer to see its exact percentage.
 
-The image above is only a screenshot. To use the dashboard, download `index.html` and open it in a browser.
+The image above is a screenshot. Click it, or [open the live dashboard](https://smith-gift.github.io/nivea-deodorant-analysis/), to use the real one.
 
 ## Screenshots
 
@@ -88,7 +90,7 @@ AI was used to clean the Excel spreadsheet, then validate and classify the data:
 
 ## Files
 
-- `index.html`: the interactive dashboard. Download it and open it in any browser.
+- `index.html`: the interactive dashboard. [Open it live](https://smith-gift.github.io/nivea-deodorant-analysis/), or download it and open it in any browser.
 - `data/nivea_survey_simulated.xlsx`: the dataset, data dictionary, change log and checks
 - `images/`: screenshots of each view
 
