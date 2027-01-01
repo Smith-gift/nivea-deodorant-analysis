@@ -85,12 +85,6 @@ AI was used to clean the Excel spreadsheet, then validate and classify the data:
 | **Excel formulas** | Used `COUNTA`, `COUNTIF`, `COUNTIFS`, `IF` and `ABS` for totals and quality checks |
 | **Documentation** | Wrote a data dictionary, change log and QA sheet |
 
-### About the simulated data
-
-- The first version was generated at random, so answers contradicted each other and no product stood out. Version 2 fixes this.
-- **Built into version 2:** product preference by gender, and a higher chance of an online-ad purchase among people who saw NIVEA ads. The dashboard shows these patterns because they were put there.
-- The workbook's **Change Log** lists every field changed and why.
-- Known limits: product duration is not linked to purchase frequency, and likelihood to recommend is not linked to satisfaction.
 
 ## Files
 
